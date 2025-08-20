@@ -6,7 +6,7 @@ embedded in a MobX React app using [`reactified-phaser`](https://www.npmjs.com/p
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+## Available Scriptsffffffffffff
 
 In the project directory, you can run:
 
